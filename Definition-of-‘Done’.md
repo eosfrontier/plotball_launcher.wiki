@@ -1,4 +1,3 @@
-# Definition of ‘Done’.
 Certain things are a given. These are the criteria all apps on Eos must adhere to, though there are exceptions in certain situations.
 
 * De applicatie moet op meerdere apparaten bruikbaar zijn, maar vooral bruikbaar op een mobiel apparaat zoals smartphone of phablet.
